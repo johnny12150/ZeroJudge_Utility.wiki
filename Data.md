@@ -6,8 +6,8 @@ For docker image info
 `/`
 
 ### ROOT(webapps)
-v3.0: `/usr/local/tomcat/webapps/ROOT`
-v3.3: `/var/lib/tomcat8/webapps/ROOT`
+- v3.0: `/usr/local/tomcat/webapps/ROOT`
+- v3.3: `/var/lib/tomcat8/webapps/ROOT`
 
 ### ZeroJudge_CONSOLE
 `/`
