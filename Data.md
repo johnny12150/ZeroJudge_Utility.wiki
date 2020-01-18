@@ -6,6 +6,7 @@ For docker image info
 `/`
 
 ### ROOT(webapps)
+Main folder to update the website
 - v3.0: `/usr/local/tomcat/webapps/ROOT`
 - v3.3: `/var/lib/tomcat8/webapps/ROOT`
 
