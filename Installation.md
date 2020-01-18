@@ -1,1 +1,1 @@
-# Install ZeroJudge
+# How to Install ZeroJudge
