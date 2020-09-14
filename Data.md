@@ -2,6 +2,10 @@
 For docker image info
 > https://github.com/leejoneshane/ZeroJudge
 
+不要客製化的話, 兩行搞定
+`docker run --name mysql -e MYSQL_ROOT_PASSWORD=206207209 -d mysql`
+`docker run --name zero -e DB_HOST=172.17.0.2 -e DB_PASSWORD=206207209 -p 80:80 -d leejoneshane/zerojudge`
+
 ### JudgeServer_CONSOLE
 `/`
 
