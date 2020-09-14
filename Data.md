@@ -8,6 +8,10 @@ For docker image info
 
 `docker run --name zero -e DB_HOST=172.17.0.2 -e DB_PASSWORD=206207209 -p 80:80 -d leejoneshane/zerojudge`
 
+查mysql ip
+
+`docker inspect mysql`
+
 ### JudgeServer_CONSOLE
 `/`
 
