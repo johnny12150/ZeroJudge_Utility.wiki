@@ -12,6 +12,8 @@ For docker image info
 
 `docker inspect mysql`
 
+see the web with `http://localhost/`
+
 ### JudgeServer_CONSOLE
 `/`
 
