@@ -14,6 +14,10 @@ For docker image info
 
 see the web with `http://localhost/`
 
+手動連結zerojudge的console
+
+`http://localhost/ZeroJudge_Server/`
+
 ### JudgeServer_CONSOLE
 `/`
 
